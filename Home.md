@@ -2,6 +2,7 @@
 
 Az eddigi oldalak -- nem föltétlenül a létrehozás sorrendjében -- a következők:
 - [[Waffle hozzáférés | Waffle.io-link]]
+- [[Android segédanyagok|Tutorials-for-Android]] -- a Halcyon javaslatára
 - [[Halcyon-nál megbeszélt adatbázis ER-diagramja | Database-ER_diagram]]
 - [[Halcyoon-nál megbeszélt váza a projektnek | Halcyonmobile-TechInterview-concept]]
 - [[Egy honlap-ként reklámozott üres lap |Home-page-of-the-Halcyon-project-TECHINT_Q_]]
