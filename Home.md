@@ -1,5 +1,5 @@
 # A HALCYON tech-interview github WIKI-je
 
 Az eddigi oldalak:
-- [Waffle.io-link]
+- [[Waffle hozzáférés | Waffle.io-link]]
 - ketto
