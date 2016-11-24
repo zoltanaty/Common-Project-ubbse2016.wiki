@@ -10,12 +10,13 @@ A webfrontend  REST  services-en keresztül komunikál a node serverrel
 A node server a mysql protokolal komunikál az adatbázissal 
 
 
-Jelentős döntések: - Programozási nyelv Java(Android)
-                   - Node server használata
-                   - Kommunikáció REST service-ekkel  
-                   - SQL adatbázis használata
-                   - Git verziókövető rendszer használata
-                   - Android 7.0-től kezdődően müködőjön 
+Jelentős döntések: 
+- Programozási nyelv Java(Android)
+- Node server használata
+- Kommunikáció REST service-ekkel  
+- SQL adatbázis használata
+- Git verziókövető rendszer használata
+- Android 7.0-től kezdődően müködőjön 
 
 [[images/Main.jpg]]    
      
