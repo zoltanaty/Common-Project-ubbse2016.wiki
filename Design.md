@@ -25,7 +25,7 @@ i. Szekvencia: Az interjuztato, miutan elinditja az alkalmazast,  betoltodnek a 
  Backlogon ezt a 3  task tartalmazza.
 
 Osztály diagramm
-[[images/class.PNG]]
+[[images/class1.PNG]]
 
 Szeqvencia diagramm
 [[images/sequence.png]]
