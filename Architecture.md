@@ -5,14 +5,14 @@ A softverünk folyamata: - node server
                         - Android frontend
                         - mysql Adatbázis
 
-Android REST service-en keresztul  kommunikal a node serverrel
-A webfrontend  REST  services-en keresztül komunikál a node serverrel
-A node server a mysql protokolal komunikál az adatbázissal 
+Android REST service-en keresztul  kommunikal a Java REST serverrel
+A webfrontend  REST  services-en keresztül komunikál a Java REST serverrel
+A Java REST server  mysql protokollal komunikál az adatbázissal 
 
 
 Jelentős döntések: 
 - Programozási nyelv Java(Android)
-- Node server használata
+- Java REST server használata (jersey-server, jersey-json)
 - Kommunikáció REST service-ekkel  
 - SQL adatbázis használata
 - Git verziókövető rendszer használata
