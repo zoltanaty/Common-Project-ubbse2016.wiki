@@ -1,4 +1,4 @@
-![](images/communication diag)A dokumentum célja bemutatni a projekt architecturáját.
+![](images/communication_diag.png)A dokumentum célja bemutatni a projekt architecturáját.
 
 A softverünk folyamata: - node server
                         - web frontend
@@ -18,5 +18,4 @@ Jelentős döntések:
 - Git verziókövető rendszer használata
 - Android 7.0-től kezdődően müködőjön 
   
-   [[images/communicationdiag.png]]
 
