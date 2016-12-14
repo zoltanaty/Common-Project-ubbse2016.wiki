@@ -23,5 +23,10 @@ RestService(Ez alkotja a REST server-t. Az IRestService egy interfész, tartalma
 -QuestionCardService
 
 
-i. Szekvencia: Az interjuztato, miutan elinditja az alkalmazast,  indulasakor betoltodnek a palyazni kivant poziciok backlogon
+i. Szekvencia: Az interjuztato, miutan elinditja az alkalmazast,  indulasakor betoltodnek a palyazni kivant poziciok. Backlogon ezt a 3  task tartalmazza
 
+Osztály diagramm
+[[images/class.PNG]]
+
+Seqventia diagramm
+[[images/sequence.png]]
