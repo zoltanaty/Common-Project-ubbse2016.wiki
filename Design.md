@@ -27,5 +27,5 @@ i. Szekvencia: Az interjuztato, miutan elinditja az alkalmazast,  betoltodnek a 
 Osztály diagramm
 [[images/class1.PNG]]
 
-Szeqvencia diagramm
+Szekvencia diagramm
 [[images/sequence.png]]
