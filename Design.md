@@ -7,13 +7,16 @@ i. Kivalasztott Komponens: Backend(REST Server)
 ii. A felsorolt osztályok mindegyike a Backend komponenshez tartozik.
 
 Fontos osztályok:
+
 Entity-k (A céljuk, hogy az Entitymanager az adatbázisból kiolvasott adatokat, Rámeppeli Entity objektumokra):
 -Answer, Position, Question, QuestionType
 
 DTO-k (Célja, hogy ilyen objektumokba tömörítve küldözgetjük az adatokat különböző layer-ek vagy komponensek között):
 -QuestionCardDTO
+
 Persistence(Ez felel az adatok perzisztenciájának a biztositásáról):
 -Entitymanager
+
 RestService(Ez alkotja a REST server-t. Az IRestService egy interfész, tartalmazza, azokat a metódusokat, amelyeket minden Rest Service osztálynak implementálnia kell.):
 -IRestService
 -AnswerService, PositionService, QuestionService, QuestionTypeService
