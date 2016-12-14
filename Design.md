@@ -23,3 +23,5 @@ RestService(Ez alkotja a REST server-t. Az IRestService egy interfész, tartalma
 -QuestionCardService
 
 
+i. Szekvencia: Az interjuztato, miutan elinditja az alkalmazast,  az alkalmazas indulasakor betoltodnek a palyazni kivant poziciok
+
