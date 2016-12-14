@@ -17,5 +17,10 @@ Jelentős döntések:
 - SQL adatbázis használata
 - Git verziókövető rendszer használata
 - Android 7.0-től kezdődően müködőjön 
-  [[images/component.png]]
+
+Kommunikációs diagramm
+[[images/communication.PNG]] 
+
+Komponens diagramm
+[[images/component.PNG]]
 
